@@ -20,6 +20,8 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 | **CM Leader (Scrum Master)** | Verifies compliance with configuration and quality standards |
 | **CM Team** | Performs the quality review and ensures traceability |
 
+#### 🔹 Requirements Quality Criteria
+
 | Nº | Quality Criterion |
 |----|--------------------|
 | **1** | The requirement is written clearly and objectively, without ambiguities or vague terms. |
