@@ -34,6 +34,19 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 | **8** | The requirement is modifiable/adaptable, allowing updates without severely compromising the rest of the system. |
 | **9** | The requirement is prioritizable, facilitating backlog management and delivery planning. |
 
+#### 🔹 Requirement Template
+
+| **Categoria**   | |
+|-----------------|---------------------------|
+| **ID**          |       |
+| **Nome**        |  |
+| **Descrição**   |  |
+| **Prioridade**  |        |
+| **Estado**      |     |
+| **Restrições**  | |
+| **Verificação** | |
+
+
 ## 2.2 Requirements (Pending Approval)
 
 ## 2.3 Requirements (Approved)
