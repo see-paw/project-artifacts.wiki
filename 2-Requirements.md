@@ -47,6 +47,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 | **Verificação** | |
 
 
+
 ## 2.2 Requirements (Pending Approval)
 
 ## 2.3 Requirements (Approved)
