@@ -47,9 +47,9 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 
 
-## 2.2 Requirements (Pending Approval)
+## 2.2 Functional Requirements (Pending Approval)
 
-## 2.3 Requirements (Approved)
+## 2.3 Functional Requirements (Approved)
 
 | **Category**   | Autenticação e Perfis  |
 |-----------------|---------------------------|
@@ -420,7 +420,11 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 | **Restrictions**  | Requer sessão iniciada e que apareçam apenas os animais favoritos.  |
 | **Verification** | Verificar se a secção “Favoritos” apresenta a lista correta dos animais guardados para o utilizador autenticado..  |
 
-## 2.4 Requirements Rastreability Matrix (RTM)
+## 2.4 Non-Functional Requirements (Pending Approval)
+
+## 2.5 Non-Functional Requirements (Approved)
+
+## 3 Requirements Rastreability Matrix (RTM)
 
 ✅
 
