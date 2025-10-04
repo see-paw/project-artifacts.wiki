@@ -38,14 +38,14 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | |
 |-----------------|---------------------------|
-| **ID**          |       |
+| **ID**          |   ``` <a id="rfap-03"></a>RFAP-03 ```    |
 | **Name**        |  |
 | **Description** |  |
 | **Status**      |     |
 | **Restrictions**  | |
 | **Verification** | |
 
-
+⚠️ The **ID** needs the HTML anchor to be properly referenced by a hyperlink across Github repositories/boards.
 
 ## 2.2 Functional Requirements (Pending Approval)
 
