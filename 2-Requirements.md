@@ -36,15 +36,14 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 #### 🔹 Requirement Template
 
-| **Categoria**   | |
+| **Category**   | |
 |-----------------|---------------------------|
 | **ID**          |       |
-| **Nome**        |  |
-| **Descrição**   |  |
-| **Prioridade**  |        |
-| **Estado**      |     |
-| **Restrições**  | |
-| **Verificação** | |
+| **Name**        |  |
+| **Description** |  |
+| **Status**      |     |
+| **Restrictions**  | |
+| **Verification** | |
 
 
 
