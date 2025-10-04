@@ -45,7 +45,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 | **Restrictions**  | |
 | **Verification** | |
 
-⚠️ The **ID** needs the HTML anchor to be properly referenced by a hyperlink across Github repositories/boards.
+⚠️ The **ID** needs the HTML anchor to be properly referenced by a hyperlink across Github repositories/boards. "RFAP-03" is an example of a requirement ID.
 
 ## 2.2 Functional Requirements (Pending Approval)
 
