@@ -38,7 +38,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | |
 |-----------------|---------------------------|
-| **ID**          |   ``` <a id="rfap-03"></a>RFAP-03 ```    |
+| **ID**          | ⚠️  ``` <a id="rfap-03"></a>RFAP-03 ```    |
 | **Name**        |  |
 | **Description** |  |
 | **Status**      |     |
