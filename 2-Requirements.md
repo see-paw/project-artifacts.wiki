@@ -426,44 +426,44 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | Requirement ID | Name | Backend | Web App | Android App |
 |----------------|------|----------|----------|--------------|
-| RFAP-01 | Registo de Utilizador |  |  |  |
-| RFAP-02 | Login |  |  |  |
-| RFAP-03 | Perfis de Utilizador |  |  |  |
-| RFAP-4  | Página de perfil do utilizador |  |  |  |
-| RFAP-5  | Página de perfil do CAA |  |  |  |
-| RFCAA-1 | Adicionar Animal |  |  |  |
-| RFCAA-2 | Editar Animal |  |  |  |
-| RFCAA-3 | Eliminar Animal |  |  |  |
-| RFCAA-4 | Listar/Consultar Animais |  |  |  |
-| RFCAA-5 | Notificação de Novo Agendamento |  |  |  |
-| RFCA-01 | Listagem de Animais |  |  |  |
-| RFCA-02 | Ficha do Animal |  |  |  |
-| RFCA-03 | Filtros |  |  |  |
-| RFCA-04 | Ordenação |  |  |  |
-| RFCA-05 | Pesquisa |  |  |  |
-| RFFOS-01 | Apadrinhar um animal |  |  |  |
-| RFFOS-02 | Simulação de pagamento e recibo |  |  |  |
-| RFFOS-03 | Consultar lista de apadrinhamentos ativos |  |  |  |
-| RFFOS-04 | Cancelar apadrinhamento |  |  |  |
-| RFFOS-05 | Consultar disponibilidade de slots |  |  |  |
-| RFFOS-06 | Agendar um slot de visita/passeio |  |  |  |
-| RFFOS-07 | Cancelar slot agendado |  |  |  |
-| RFFOS-08 | Consultar histórico de apadrinhamentos |  |  |  |
-| RFFOS-09 | Indicar animal totalmente apadrinhado |  |  |  |
-| RFN-01 | Notificações básicas (mock) |  |  |  |
-| RFOW-01 | Pedido de Ownership |  |  |  |
-| RFOW-02 | Visualizar Informação sobre o processo de Ownership |  |  |  |
-| RFOWN-03 | Formulário de Pedido de Ownership |  |  |  |
-| RFOWN-04 | Registo do Pedido e Estado Inicial |  |  |  |
-| RFOWN-05 | Aprovação pelo CAA |  |  |  |
-| RFOWN-06 | Consulta do Estado do pedido de Ownership |  |  |  |
-| RFOWN-07 | Atualização do estado do animal |  |  |  |
-| RFOWN-08 | Simulação de Pagamento Mensal |  |  |  |
-| RFOWN-09 | Propor Período de Convivência |  |  |  |
-| RFOWN-10 | Consultar lista de Ownerships ativos |  |  |  |
-| RFOWN-11 | Notificação ao CAA de Novo Pedido de Ownership |  |  |  |
-| RFOWN-12 | Notificação ao Utilizador da Decisão do CAA |  |  |  |
-| RFOWN-13 | Lembrete de Levantamento/Entrega |  |  |  |
-| RFOWN-14 | Consultar histórico de Ownerships |  |  |  |
-| RFU-01  | Favoritos |  |  |  |
-| RFU-02  | Ver Favoritos |  |  |  |
+| RFAP-01 | Registo de Utilizador | ✅ | ✅ | ✅ |
+| RFAP-02 | Login | ✅ | ✅ | ✅ |
+| RFAP-03 | Perfis de Utilizador | ✅ | ✅ | ✅ |
+| RFAP-4  | Página de perfil do utilizador | ✅ | ✅ | ✅ |
+| RFAP-5  | Página de perfil do CAA | ✅ | ✅ |  |
+| RFCAA-1 | Adicionar Animal | ✅ | ✅ |  |
+| RFCAA-2 | Editar Animal | ✅ | ✅ |  |
+| RFCAA-3 | Eliminar Animal | ✅ | ✅ |  |
+| RFCAA-4 | Listar/Consultar Animais | ✅ | ✅ | ✅ |
+| RFCAA-5 | Notificação de Novo Agendamento | ✅ | ✅ |  |
+| RFCA-01 | Listagem de Animais | ✅ | ✅ | ✅ |
+| RFCA-02 | Ficha do Animal | ✅ | ✅ | ✅ |
+| RFCA-03 | Filtros |  | ✅ | ✅ |
+| RFCA-04 | Ordenação |  | ✅ | ✅ |
+| RFCA-05 | Pesquisa | ✅ | ✅ | ✅ |
+| RFFOS-01 | Apadrinhar um animal | ✅ | ✅ | ✅ |
+| RFFOS-02 | Simulação de pagamento e recibo | ✅ | ✅ | ✅ |
+| RFFOS-03 | Consultar lista de apadrinhamentos ativos | ✅ | ✅ | ✅ |
+| RFFOS-04 | Cancelar apadrinhamento | ✅ | ✅ | ✅ |
+| RFFOS-05 | Consultar disponibilidade de slots | ✅ | ✅ | ✅ |
+| RFFOS-06 | Agendar um slot de visita/passeio | ✅ | ✅ | ✅ |
+| RFFOS-07 | Cancelar slot agendado | ✅ | ✅ | ✅ |
+| RFFOS-08 | Consultar histórico de apadrinhamentos | ✅ | ✅ | ✅ |
+| RFFOS-09 | Indicar animal totalmente apadrinhado | ✅ | ✅ | ✅ |
+| RFN-01 | Notificações básicas (mock) | ✅ | ✅ | ✅ |
+| RFOW-01 | Pedido de Ownership | ✅ | ✅ | ✅ |
+| RFOW-02 | Visualizar Informação sobre o processo de Ownership |  | ✅ | ✅ |
+| RFOWN-03 | Formulário de Pedido de Ownership | ✅ | ✅ | ✅ |
+| RFOWN-04 | Registo do Pedido e Estado Inicial | ✅ | ✅ | ✅ |
+| RFOWN-05 | Aprovação pelo CAA | ✅ | ✅ |  |
+| RFOWN-06 | Consulta do Estado do pedido de Ownership | ✅ | ✅ | ✅ |
+| RFOWN-07 | Atualização do estado do animal | ✅ | ✅ |  |
+| RFOWN-08 | Simulação de Pagamento Mensal | ✅ | ✅ | ✅ |
+| RFOWN-09 | Propor Período de Convivência | ✅ | ✅ | ✅ |
+| RFOWN-10 | Consultar lista de Ownerships ativos | ✅ | ✅ | ✅ |
+| RFOWN-11 | Notificação ao CAA de Novo Pedido de Ownership | ✅ | ✅ |  |
+| RFOWN-12 | Notificação ao Utilizador da Decisão do CAA | ✅ | ✅ | ✅ |
+| RFOWN-13 | Lembrete de Levantamento/Entrega | ✅ | ✅ | ✅ |
+| RFOWN-14 | Consultar histórico de Ownerships | ✅ | ✅ | ✅ |
+| RFU-01  | Favoritos | ✅ | ✅ | ✅ |
+| RFU-02  | Ver Favoritos | ✅ | ✅ | ✅ |
