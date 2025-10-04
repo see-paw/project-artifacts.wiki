@@ -424,7 +424,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 ## 2.5 Non-Functional Requirements (Approved)
 
-## 3 Requirements Rastreability Matrix (RTM)
+## 2.6 Requirements Rastreability Matrix (RTM)
 
 ✅
 
