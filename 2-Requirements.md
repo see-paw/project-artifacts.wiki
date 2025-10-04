@@ -53,7 +53,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Autenticação e Perfis  |
 |-----------------|---------------------------|
-| **ID**          | RFAP-01  |
+| **ID**          | <a id="rfap-01"></a>RFAP-01 |
 | **Name**        | Registo de Utilizador  |
 | **Description** | O sistema deve permitir o registo de novos utilizadores através de email e palavra-passe.  |
 | **Status**      | Aprovado  |
@@ -62,7 +62,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Autenticação e Perfis  |
 |-----------------|---------------------------|
-| **ID**          | RFAP-02  |
+| **ID**          | <a id="rfap-02"></a>RFAP-02 |
 | **Name**        | Login  |
 | **Description** | O sistema deve permitir que utilizadores façam login com email e palavra-passe.  |
 | **Status**      | Aprovado |
@@ -71,7 +71,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Autenticação e Perfis  |
 |-----------------|---------------------------|
-| **ID**          | RFAP-03  |
+| **ID**          | <a id="rfap-03"></a>RFAP-03 |
 | **Name**        | Perfis de Utilizador  |
 | **Description** | O sistema deve suportar três papéis: Utilizador, Admin CAA e Platform Admin.  |
 | **Status**      | Aprovado |
@@ -80,7 +80,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Autenticação e Perfis  |
 |-----------------|---------------------------|
-| **ID**          | RFAP-4  |
+| **ID**          | <a id="rfap-4"></a>RFAP-4 |
 | **Name**        | Página de perfil do utilizador  |
 | **Description** | O sistema deve ter uma página de perfil com informação detalhada sobre o utilizador/CAA.  |
 | **Status**      | Aprovado |
@@ -89,7 +89,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Autenticação e Perfis  |
 |-----------------|---------------------------|
-| **ID**          | RFAP-5 |
+| **ID**          | <a id="rfap-5"></a>RFAP-5 |
 | **Name**        | Página de perfil do CAA  |
 | **Description** | O sistema deve ter uma página de perfil com informação detalhada sobre o  Admin CAA.  |
 | **Status**      | Aprovado |
@@ -98,7 +98,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | CAA |
 |-----------------|---------------------------|
-| **ID**          | RFCAA-1 |
+| **ID**          | <a id="rfcaa-1"></a>RFCAA-1 |
 | **Name**        | Adicionar Animal |
 | **Description** | O sistema deverá permitir que o Admin CAA adicione um novo animal à plataforma, preenchendo os campos obrigatórios (nome, espécie, sexo, idade, porte, cor, estado, etc). |
 | **Status**      | Aprovado |
@@ -107,7 +107,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | CAA |
 |-----------------|---------------------------|
-| **ID**          | RFCAA-2 |
+| **ID**          | <a id="rfcaa-2"></a>RFCAA-2 |
 | **Name**        | Editar Animal |
 | **Description** | O sistema deverá permitir que o Admin CAA edite os dados de um animal existente. |
 | **Status**      | Aprovado |
@@ -116,7 +116,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | CAA |
 |-----------------|---------------------------|
-| **ID**          | RFCAA-3 |
+| **ID**          | <a id="rfcaa-3"></a>RFCAA-3 |
 | **Name**        | Eliminar Animal |
 | **Description** | O sistema deverá permitir que o Admin CAA elimine um animal da plataforma |
 | **Status**      | Aprovado |
@@ -125,7 +125,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | CAA |
 |-----------------|---------------------------|
-| **ID**          | RFCAA-4 |
+| **ID**          | <a id="rfcaa-4"></a>RFCAA-4 |
 | **Name**        | Listar/Consultar Animais |
 | **Description** | O sistema deverá permitir que o Admin CAA liste e consulte os detalhes dos animais sob sua gestão, com filtros e pesquisa básica. |
 | **Status**      | Aprovado |
@@ -134,7 +134,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | CAA |
 |-----------------|---------------------------|
-| **ID**          | RFCAA-5 |
+| **ID**          | <a id="rfcaa-5"></a>RFCAA-5 |
 | **Name**        | Notificação de Novo Agendamento |
 | **Description** | O sistema deverá notificar o Admin CAA sempre que for submetido um novo agendamento de convivência para um dos animais do abrigo. |
 | **Status**      | Aprovado |
@@ -143,7 +143,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Catálogo de Animais  |
 |-----------------|---------------------------|
-| **ID**          | RFCA-01  |
+| **ID**          | <a id="rfca-01"></a>RFCA-01 |
 | **Name**        | Listagem de Animais  |
 | **Description** | O sistema deve listar todos os animais disponíveis na plataforma.  |
 | **Status**      | Aprovado |
@@ -152,7 +152,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Catálogo de Animais  |
 |-----------------|---------------------------|
-| **ID**          | RFCA-02  |
+| **ID**          | <a id="rfca-02"></a>RFCA-02 |
 | **Name**        | Ficha do Animal  |
 | **Description** | O sistema deverá listar os animais disponíveis na plataforma, apresentando fotografia e informações básicas. |
 | **Status**      | Aprovado |
@@ -161,7 +161,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Catálogo de Animais  |
 |-----------------|---------------------------|
-| **ID**          | RFCA-03  |
+| **ID**          | <a id="rfca-03"></a>RFCA-03 |
 | **Name**        | Filtros  |
 | **Description** | O sistema deve permitir filtrar animais, por exemplo, por tipo de animal, idade, cor, raça e estado.  |
 | **Status**      | Aprovado |
@@ -170,7 +170,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Catálogo de Animais  |
 |-----------------|---------------------------|
-| **ID**          | RFCA-04  |
+| **ID**          | <a id="rfca-04"></a>RFCA-04 |
 | **Name**        | Ordenação  |
 | **Description** | O sistema deve permitir ordenar os animais por nome e idade.  |
 | **Status**      | Aprovado |
@@ -179,7 +179,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Catálogo de Animais  |
 |-----------------|---------------------------|
-| **ID**          | RFCA-05  |
+| **ID**          | <a id="rfca-05"></a>RFCA-05 |
 | **Name**        | Pesquisa  |
 | **Description** | O sistema deverá permitir pesquisa textual por nome do abrigo ou por nome do animal. |
 | **Status**      | Aprovado |
@@ -188,7 +188,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Fostering  |
 |-----------------|---------------------------|
-| **ID**          | RFFOS-01  |
+| **ID**          | <a id="rffos-01"></a>RFFOS-01 |
 | **Name**        | Apadrinhar um animal  |
 | **Description** | O sistema deverá permitir que o utilizador apadrinhe (fostering) um animal escolhido, definindo o valor mensal da sua contribuição. O valor definido no momento do apadrinhamento não poderá ser alterado posteriormente.  |
 | **Status**      | Aprovado |
@@ -197,7 +197,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Fostering  |
 |-----------------|---------------------------|
-| **ID**          | RFFOS-02  |
+| **ID**          | <a id="rffos-02"></a>RFFOS-02 |
 | **Name**        | Simulação de pagamento e recibo  |
 | **Description** | O sistema deverá simular o pagamento do apadrinhamento realizado pelo utilizador e disponibilizar um recibo correspondente à contribuição mensal.  |
 | **Status**      | Aprovado |
@@ -206,7 +206,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Fostering  |
 |-----------------|---------------------------|
-| **ID**          | RFFOS-03  |
+| **ID**          | <a id="rffos-03"></a>RFFOS-03 |
 | **Name**        | Consultar lista de apadrinhamentos ativos  |
 | **Description** | O sistema deverá permitir que o utilizador consulte a lista de todos os animais que apadrinha atualmente, apresentando informação essencial de cada apadrinhamento (nome do animal, fotografia, valor mensal definido e estado do apadrinhamento).  |
 | **Status**      | Aprovado |
@@ -215,7 +215,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Fostering  |
 |-----------------|---------------------------|
-| **ID**          | RFFOS-04  |
+| **ID**          | <a id="rffos-04"></a>RFFOS-04 |
 | **Name**        | Cancelar apadrinhamento  |
 | **Description** | O sistema deverá permitir que o utilizador cancele um apadrinhamento ativo, deixando de assumir a contribuição mensal associada ao mesmo.  |
 | **Status**      | Aprovado |
@@ -224,7 +224,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Fostering  |
 |-----------------|---------------------------|
-| **ID**          | RFFOS-05  |
+| **ID**          | <a id="rffos-05"></a>RFFOS-05 |
 | **Name**        | Consultar disponibilidade de slots  |
 | **Description** | O sistema deverá permitir que o utilizador consulte a disponibilidade de slots de visita ou passeio associados ao animal que apadrinha.  |
 | **Status**      | Aprovado |
@@ -233,7 +233,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Fostering  |
 |-----------------|---------------------------|
-| **ID**          | RFFOS-06  |
+| **ID**          | <a id="rffos-06"></a>RFFOS-06 |
 | **Name**        | Agendar um slot de visita/passeio  |
 | **Description** | O sistema deverá permitir que o utilizador agende um slot de visita ou passeio com o animal que apadrinha, escolhendo entre os períodos disponíveis.  |
 | **Status**      | Aprovado |
@@ -242,7 +242,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Fostering  |
 |-----------------|---------------------------|
-| **ID**          | RFFOS-07  |
+| **ID**          | <a id="rffos-07"></a>RFFOS-07 |
 | **Name**        | Cancelar slot agendado  |
 | **Description** | O sistema deverá permitir que o utilizador cancele um slot de visita ou passeio previamente agendado com o animal que apadrinha.  |
 | **Status**      | Aprovado |
@@ -251,7 +251,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Fostering  |
 |-----------------|---------------------------|
-| **ID**          | RFFOS-08  |
+| **ID**          | <a id="rffos-08"></a>RFFOS-08 |
 | **Name**        | Consultar histórico de apadrinhamentos  |
 | **Description** | O sistema deverá permitir que o utilizador consulte os seus apadrinhamentos, distinguindo entre os que se encontram ativos e os que já foram cancelados.  |
 | **Status**      | Aprovado |
@@ -260,7 +260,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Fostering  |
 |-----------------|---------------------------|
-| **ID**          | RFFOS-09  |
+| **ID**          | <a id="rffos-09"></a>RFFOS-09 |
 | **Name**        | Indicar animal totalmente apadrinhado  |
 | **Description** | O sistema deverá tornar visível ao público quando um animal já atingiu o valor máximo de apadrinhamentos necessários para as suas despesas mensais.  |
 | **Status**      | Aprovado |
@@ -269,7 +269,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Notificações  |
 |-----------------|---------------------------|
-| **ID**          | RFN-01  |
+| **ID**          | <a id="rfn-01"></a>RFN-01 |
 | **Name**        | Notificações básicas (mock)  |
 | **Description** | O sistema deve exibir notificações simuladas (mock) no front-end, no canto superior direito da página.  |
 | **Status**      | Aprovado |
@@ -278,7 +278,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Ownership |
 |-----------------|---------------------------|
-| **ID**          | RFOW-01 |
+| **ID**          | <a id="rfow-01"></a>RFOW-01 |
 | **Name**        | Pedido de Ownership |
 | **Description** | O sistema deve permitir ao utilizador submeter um pedido de Ownership para um animal |
 | **Status**      | Aprovado |
@@ -287,7 +287,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Ownership |
 |-----------------|---------------------------|
-| **ID**          | RFOW-02 |
+| **ID**          | <a id="rfow-02"></a>RFOW-02 |
 | **Name**        | Visualizar Informação sobre o processo de Ownership |
 | **Description** | O sistema deve permitir ao utilizador visualizar uma página informativa que explica o conceito de Ownership, as suas regras, responsabilidades e benefícios antes antes de submeter o pedido. |
 | **Status**      | Aprovado |
@@ -296,7 +296,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Ownership |
 |-----------------|---------------------------|
-| **ID**          | RFOWN-03 |
+| **ID**          | <a id="rfown-03"></a>RFOWN-03 |
 | **Name**        | Formulário de Pedido de Ownership |
 | **Description** | O sistema deverá disponibilizar um formulário para o utilizador preencher com as informações necessárias ao pedido, incluindo dados pessoais e bancários. |
 | **Status**      | Aprovado |
@@ -305,7 +305,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Ownership |
 |-----------------|---------------------------|
-| **ID**          | RFOWN-04 |
+| **ID**          | <a id="rfown-04"></a>RFOWN-04 |
 | **Name**        | Registo do Pedido e Estado Inicial |
 | **Description** | O sistema deverá criar um registo do pedido de Ownership após submissão válida, atribuindo-lhe automaticamente o estado inicial “Pendente”. |
 | **Status**      | Aprovado |
@@ -314,7 +314,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Ownership |
 |-----------------|---------------------------|
-| **ID**          | RFOWN-05 |
+| **ID**          | <a id="rfown-05"></a>RFOWN-05 |
 | **Name**        | Aprovação pelo CAA |
 | **Description** | O sistema deverá permitir que o Admin CAA aprove ou recuse um pedido de Ownership após análise. |
 | **Status**      | Aprovado |
@@ -323,7 +323,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Ownership |
 |-----------------|---------------------------|
-| **ID**          | RFOWN-06 |
+| **ID**          | <a id="rfown-06"></a>RFOWN-06 |
 | **Name**        | Consulta do Estado do pedido de Ownership |
 | **Description** | O sistema deverá permitir que o utilizador consulte o estado dos seus pedidos de Ownership. |
 | **Status**      | Aprovado |
@@ -332,7 +332,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Ownership |
 |-----------------|---------------------------|
-| **ID**          | RFOWN-07 |
+| **ID**          | <a id="rfown-07"></a>RFOWN-07 |
 | **Name**        | Atualização do estado do animal  |
 | **Description** | O sistema deverá atualizar automaticamente o estado do animal para "owner" quando um pedido de Ownership for aprovado, impedindo novos pedidos ou apadrinhamentos. |
 | **Status**      | Aprovado |
@@ -341,7 +341,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Ownership |
 |-----------------|---------------------------|
-| **ID**          | RFOWN-08 |
+| **ID**          | <a id="rfown-08"></a>RFOWN-08 |
 | **Name**        | Simulação de Pagamento Mensal |
 | **Description** | O sistema deverá simular o pagamento mensal associado ao contrato de Ownership e gerar um recibo mock correspondente. |
 | **Status**      | Aprovado |
@@ -350,7 +350,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Ownership |
 |-----------------|---------------------------|
-| **ID**          | RFOWN-09 |
+| **ID**          | <a id="rfown-09"></a>RFOWN-09 |
 | **Name**        | Propor Período de Convivência |
 | **Description** | O sistema deverá permitir que o owner proponha um agendamento de convivência para levantar o animal por um ou mais dias, indicando a hora de levantamento e de entrega. |
 | **Status**      | Aprovado |
@@ -359,7 +359,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Ownership |
 |-----------------|---------------------------|
-| **ID**          | RFOWN-10 |
+| **ID**          | <a id="rfown-10"></a>RFOWN-10 |
 | **Name**        | Consultar lista de Ownerships ativos |
 | **Description** | O sistema deverá permitir que o utilizador consulte a lista dos animais de que é owner atualmente, apresentando nome, fotografia e valor mensal. |
 | **Status**      | Aprovado |
@@ -368,7 +368,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Ownership |
 |-----------------|---------------------------|
-| **ID**          | RFOWN-11 |
+| **ID**          | <a id="rfown-11"></a>RFOWN-11 |
 | **Name**        | Notificação ao CAA de Novo Pedido de Ownership |
 | **Description** | O sistema deve exibir uma notificação ao Admin CAA sempre que for criado um novo pedido de Ownership. |
 | **Status**      | Aprovado |
@@ -377,7 +377,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Ownership |
 |-----------------|---------------------------|
-| **ID**          | RFOWN-12 |
+| **ID**          | <a id="rfown-12"></a>RFOWN-12 |
 | **Name**        | Notificação ao Utilizador da Decisão do CAA |
 | **Description** | O sistema deverá notificar o utilizador quando o seu pedido de Ownership for aprovado ou recusado. |
 | **Status**      | Aprovado |
@@ -386,7 +386,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Ownership |
 |-----------------|---------------------------|
-| **ID**          | RFOWN-13 |
+| **ID**          | <a id="rfown-13"></a>RFOWN-13 |
 | **Name**        | Lembrete de Levantamento/Entrega |
 | **Description** | O sistema deverá emitir um lembrete in-app para o utilizador e o CAA algumas horas antes do horário agendado de levantamento e entrega. |
 | **Status**      | Aprovado |
@@ -395,7 +395,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Ownership |
 |-----------------|---------------------------|
-| **ID**          | RFOWN-14 |
+| **ID**          | <a id="rfown-14"></a>RFOWN-14 |
 | **Name**        | Consultar histórico de Ownerships |
 | **Description** | O sistema deverá permitir que o utilizador consulte os seus Ownerships, distinguindo entre os que se encontram ativos e os que já foram terminados.  |
 | **Status**      | Aprovado |
@@ -404,7 +404,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Utilizadores  |
 |-----------------|---------------------------|
-| **ID**          | RFU-01  |
+| **ID**          | <a id="rfu-01"></a>RFU-01 |
 | **Name**        | Favoritos  |
 | **Description** | O sistema deverá permitir que o utilizador adicione e remova animais dos seus favoritos. |
 | **Status**      | Aprovado |
@@ -413,7 +413,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 
 | **Category**   | Utilizadores  |
 |-----------------|---------------------------|
-| **ID**          | RFU-02  |
+| **ID**          | <a id="rfu-02"></a>RFU-02 |
 | **Name**        | Ver Favoritos  |
 | **Description** | O sistema deverá permitir que o utilizador visualize a lista dos seus animais favoritos.  |
 | **Status**      | Aprovado |
