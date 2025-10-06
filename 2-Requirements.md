@@ -429,7 +429,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 | **ID** | <a id="rnfs-1"></a>RNFS-1 |
 | **Name** | Passwords Fortes |
 | **Description** | As passwords devem obedecer a regras de segurança (mínimo de caracteres, combinação de letras e números). |
-| **Status** | Proposto |
+| **Status** | Aprovado |
 | **Restrictions** | Aplicável ao registo da password. |
 | **Verification** | Testar password inválida → rejeição com mensagem clara |
 
@@ -438,7 +438,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 | **ID** | <a id="rnfs-2"></a>RNFS-2 |
 | **Name** | Proteção de Dados |
 | **Description** | Dados pessoais e sensíveis são armazenados e transmitidos com encriptação adequada. |
-| **Status** | Proposto |
+| **Status** | Aprovado |
 | **Restrictions** | Passwords com hash seguro; comunicações via HTTPS. |
 | **Verification** | Passwords com hash seguro; comunicações via HTTPS. |
 
@@ -448,7 +448,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 | **ID** | <a id="rnfu-1"></a>RNFU-1 |
 | **Name** | Mensagens Claras |
 | **Description** | Mensagens claras e feedback visual em ações como login, registo, pedidos de fostering/ownership, erros, etc. |
-| **Status** | Proposto |
+| **Status** | Aprovado |
 | **Restrictions** | - |
 | **Verification** | Mensagens curtas, indicam o campo com sucesso/problema e o que fazer. |
 
@@ -458,7 +458,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 | **ID** | <a id="rnfu-2"></a>RNFU-2 |
 | **Name** | Responsividade |
 | **Description** | A aplicação Web adapta-se a desktop, tablet e mobile mantendo usabilidade. |
-| **Status** | Proposto |
+| **Status** | Aprovado |
 | **Restrictions** | - |
 | **Verification** | Testar várias resoluções; verificar acessibilidade de botões e texto. |
 
@@ -468,7 +468,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 | **ID** | <a id="rnfp-1"></a>RNFP-1 |
 | **Name** | Funcionalidades de Admin apenas na Web |
 | **Description** | As funcionalidades do Admin CAA (gestão do perfil do CAA, CRUD animais, gestão de pedidos de ownership, gestão agenda dos animais, etc.)  serão disponibilizadas apenas na aplicação Web. A aplicação Mobile destina-se ao utilizador final (consulta, filtros, favoritos, criação/consulta de pedidos de ownership e fostering,etc.). |
-| **Status** | Proposto |
+| **Status** | Aprovado |
 | **Restrictions** | A versão Mobile não inclui navegação, ecrãs, nem componentes de UI das funcionalidades do Admin CAA. A API continua única e protegida por papéis; o acesso do Admin CAA faz-se via Web. |
 | **Verification** | Na app mobile não existem rotas/menus/botões para as funcionalidades de Admin CAA. Na app web confirma que apenas papéis autorizados conseguem executar operações de Admin CAA. |
 
@@ -478,7 +478,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 | **ID** | <a id="rnfd-1"></a>RNFD-1 |
 | **Name** | Performance |
 | **Description** | Páginas carregam em < 3 s em condições normais de rede. |
-| **Status** | Proposto |
+| **Status** | Aprovado |
 | **Restrictions** | - |
 | **Verification** | Medir tempo de carregamento com Lighthouse ou WebPageTest. |
 
@@ -487,7 +487,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 | **ID** | <a id="rnfm-1"></a>RNFM-1 |
 | **Name** | Facilidade de Manutenção |
 | **Description** | Código modular por camadas (API, Application, Domain, Persistence), permitindo manutenção independente. |
-| **Status** | Proposto |
+| **Status** | Aprovado |
 | **Restrictions** | - |
 | **Verification** | Seguir Clean Architecture e boas práticas de versionamento;Revisão de código confirma modularidade e separação entre camadas. |
 
@@ -496,7 +496,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 | **ID** | <a id="rnfdi-1"></a>RNFDi-1 |
 | **Name** | Disponibilidade do Sistema |
 | **Description** | Sistema disponível 24h/dia com downtime < 5% mensal. |
-| **Status** | Proposto |
+| **Status** | Aprovado |
 | **Restrictions** | - |
 | **Verification** | Logs e relatórios de uptime. |
 
@@ -505,7 +505,7 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 | **ID** | <a id="rnfdr-1"></a>RNFDr-1 |
 | **Name** | Backup da Base de Dados |
 | **Description** | O sistema deve utilizar AWS RDS PostgreSQL ou Azure Database (ou equivalente) para PostgreSQL (ou equivalente) com backups automáticos diários, e capacidade de point-in-time recovery para garantir recuperação de dados em caso de falha.|
-| **Status** | Proposto |
+| **Status** | Aprovado |
 | **Restrictions** | Aplicável apenas em ambiente de produção cloud (AWS/Azure); backups automáticos dependem do serviço gerido de base de dados. |
 | **Verification** | Validar backups diários ativos. Testar procedimento de restore. |
 
