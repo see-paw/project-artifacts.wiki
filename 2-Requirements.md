@@ -249,24 +249,6 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 | **Restrictions**  | O cancelamento apenas pode ser feito em slots futuros e deverá respeitar um prazo mínimo definido pelo centro de acolhimento (ex.: até X horas antes da visita). Após o cancelamento, o slot deverá voltar a ficar disponível para outros padrinhos do animal.  |
 | **Verification** | Verificar se o utilizador consegue cancelar slots que ainda não ocorreram. Verificar se, após o cancelamento, o slot volta a constar na lista de disponibilidade.  |
 
-| **Category**   | Fostering  |
-|-----------------|---------------------------|
-| **ID**          | <a id="rffos-08"></a>RFFOS-08 |
-| **Name**        | Consultar histórico de apadrinhamentos  |
-| **Description** | O sistema deverá permitir que o utilizador consulte os seus apadrinhamentos, distinguindo entre os que se encontram ativos e os que já foram cancelados.  |
-| **Status**      | Aprovado |
-| **Restrictions**  | Apenas os apadrinhamentos do próprio utilizador deverão ser apresentados. A lista deverá separar claramente os apadrinhamentos ativos dos cancelados.  |
-| **Verification** | Verificar se o sistema apresenta corretamente todos os apadrinhamentos do utilizador. Verificar se é feita a distinção entre ativos e cancelados.  Verificar apresentação adequada quando não existirem registos  |
-
-| **Category**   | Fostering  |
-|-----------------|---------------------------|
-| **ID**          | <a id="rffos-09"></a>RFFOS-09 |
-| **Name**        | Indicar animal totalmente apadrinhado  |
-| **Description** | O sistema deverá tornar visível ao público quando um animal já atingiu o valor máximo de apadrinhamentos necessários para as suas despesas mensais.  |
-| **Status**      | Aprovado |
-| **Restrictions**  | Esta indicação deverá estar sempre associada ao perfil do animal. Animais totalmente apadrinhados não poderão receber novos apadrinhamentos.  |
-| **Verification** | Verificar se, ao consultar o perfil de um animal, o sistema assinala corretamente quando o valor máximo de apadrinhamentos foi atingido. Verificar se, nestes casos, não existe a opção de iniciar novo apadrinhamento.  |
-
 | **Category**   | Notificações  |
 |-----------------|---------------------------|
 | **ID**          | <a id="rfn-01"></a>RFN-01 |
