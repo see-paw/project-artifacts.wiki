@@ -249,15 +249,6 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 | **Restrictions**  | O cancelamento apenas pode ser feito em slots futuros e deverá respeitar um prazo mínimo definido pelo centro de acolhimento (ex.: até X horas antes da visita). Após o cancelamento, o slot deverá voltar a ficar disponível para outros padrinhos do animal.  |
 | **Verification** | Verificar se o utilizador consegue cancelar slots que ainda não ocorreram. Verificar se, após o cancelamento, o slot volta a constar na lista de disponibilidade.  |
 
-| **Category**   | Notificações  |
-|-----------------|---------------------------|
-| **ID**          | <a id="rfn-01"></a>RFN-01 |
-| **Name**        | Notificações básicas (mock)  |
-| **Description** | O sistema deve exibir notificações simuladas (mock) no front-end, no canto superior direito da página.  |
-| **Status**      | Aprovado |
-| **Restrictions**  | Apenas in-app; não existe envio real por email/SMS; posição padrão no UI (ex.: canto superior direito). |
-| **Verification** | Verificar se, perante um evento simulado, surge uma notificação visível. Verificar se a notificação pode ser marcada como lida/fechada. |
-
 | **Category**   | Ownership |
 |-----------------|---------------------------|
 | **ID**          | <a id="rfow-01"></a>RFOW-01 |
