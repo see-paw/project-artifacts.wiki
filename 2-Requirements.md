@@ -73,10 +73,10 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 |-----------------|---------------------------|
 | **ID**          | <a id="rfap-03"></a>RFAP-03 |
 | **Name**        | Perfis de Utilizador  |
-| **Description** | O sistema deve suportar três papéis: Utilizador, Admin CAA e Platform Admin.  |
+| **Description** | O sistema deve suportar dois papéis: Utilizador, Admin CAA |
 | **Status**      | Aprovado |
-| **Restrictions**  | “Platform Admin” não pode ser criado via registo público.  |
-| **Verification** | Verificar se uma conta criada recebe o papel “Utilizador”. Verificar se “Admin CAA” e “Platform Admin” têm permissões diferenciadas. Verificar impossibilidade de criar “Platform Admin” via registo. |
+| **Restrictions**  | -  |
+| **Verification** | Verificar se uma conta criada recebe o papel “Utilizador”. Verificar se “Admin CAA” têm permissões diferenciadas.|
 
 | **Category**   | Autenticação e Perfis  |
 |-----------------|---------------------------|
@@ -365,15 +365,6 @@ Each requirement is reviewed according to the **Requirements Quality Criteria**,
 | **Status**      | Aprovado |
 | **Restrictions**  | Mock notification (sem email); tempo configurável (ex: 2h antes). |
 | **Verification** | Verificar se o lembrete é emitido automaticamente no tempo definido. |
-
-| **Category**   | Ownership |
-|-----------------|---------------------------|
-| **ID**          | <a id="rfown-14"></a>RFOWN-14 |
-| **Name**        | Consultar histórico de Ownerships |
-| **Description** | O sistema deverá permitir que o utilizador consulte os seus Ownerships, distinguindo entre os que se encontram ativos e os que já foram terminados.  |
-| **Status**      | Aprovado |
-| **Restrictions**  | Apenas os Ownerships do próprio utilizador deverão ser apresentados. A lista deverá separar claramente os Ownerships ativos dos terminados. |
-| **Verification** | Verificar se o sistema apresenta corretamente todos os ownerships do utilizador. Verificar se é feita a distinção entre ativos e terminados.  Verificar apresentação adequada quando não existirem registos  |
 
 | **Category**   | Utilizadores  |
 |-----------------|---------------------------|
